@@ -28,7 +28,7 @@ Build and verify the Android APK from the source commit you intend to release. K
 Push the source commit to `origin`. From the repository root, run the following command with the next version and its release notes.
 
 ```powershell
-.\scripts\Publish-AndroidRelease.ps1 -Tag v1.0.1 -NotesFile .\release-notes.local.md
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\Publish-AndroidRelease.ps1 -Tag v1.0.1 -NotesFile .\release-notes.local.md
 ```
 
 Each published version keeps its own release page. The latest APK link stays the same.
