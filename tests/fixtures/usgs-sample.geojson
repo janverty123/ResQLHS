@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "metadata": { "title": "FAKE sample shaped like the USGS feed (test data only)" },
+  "features": [
+    { "id": "fake0001", "properties": { "mag": 5.1, "place": "FAKE near Luzon", "time": 1765080180000, "updated": 1765080600000 }, "geometry": { "type": "Point", "coordinates": [121.3, 15.0, 10] } },
+    { "id": "fake0002", "properties": { "mag": 6.5, "place": "FAKE far away", "time": 1765080000000, "updated": 1765080000000 }, "geometry": { "type": "Point", "coordinates": [140.0, 35.0, 30] } },
+    { "id": "fake0003", "properties": { "mag": 3.0, "place": "FAKE small and near", "time": 1765080000000, "updated": 1765080000000 }, "geometry": { "type": "Point", "coordinates": [121.07, 14.73, 5] } }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Lagro High School",
+  "city": "Quezon City, Philippines",
+  "latitude": 14.7275,
+  "longitude": 121.0665,
+  "note": "APPROXIMATE coordinates, to verify. Used only for distance in feed suggestions.",
+  "evacuationArea": { "text": "Ascension Road (Evacuation Area)", "source": "Lagro HS SDRRMC evacuation map", "approved": false }
+}

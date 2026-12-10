@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434743602795",
+    "project_id": "resqlhs",
+    "storage_bucket": "resqlhs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434743602795:android:8bea26a55f08e3060c4b2e",
+        "android_client_info": {
+          "package_name": "ph.lagro.resqlhs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArZ3y6FpWuBep-bS2c2Tpm2mCParffhn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

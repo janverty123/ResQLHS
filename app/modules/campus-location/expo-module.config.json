@@ -1,0 +1,6 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": ["ph.lagro.resqlhs.location.CampusLocationModule"]
+  }
+}

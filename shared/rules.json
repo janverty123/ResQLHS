@@ -1,0 +1,17 @@
+{
+  "note": "PLACEHOLDER until DRRM Coordinator approves. Never hard-code these values in app code.",
+  "earthquake": {
+    "rules": [
+      { "level": "red", "minMagnitude": 6.0, "maxDistanceKm": 150 },
+      { "level": "orange", "minMagnitude": 5.0, "maxDistanceKm": 100 },
+      { "level": "yellow", "minMagnitude": 4.0, "maxDistanceKm": 50 }
+    ]
+  },
+  "typhoon": {
+    "rules": [
+      { "level": "red", "minSignal": 4 },
+      { "level": "orange", "minSignal": 3 },
+      { "level": "yellow", "minSignal": 1 }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+node_modules/
+.expo/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*service-account*.json
+*serviceAccount*.json
+firebase-adminsdk*.json
+*.keystore
+*.jks
+.DS_Store
+Thumbs.db
+
+# Local school materials and generated deliverables.
+/docs/
+/references/
+/exports/
+/.agents/
+/*.local.md
+/CLAUDE.md
+/STATUS.md
+/DECISIONS.md
+*.apk
+*.aab

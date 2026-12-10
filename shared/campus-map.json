@@ -1,0 +1,1647 @@
+{
+ "approved": false,
+ "note": "Traced from Lagro HS SDRRMC evacuation map. PENDING DRRM APPROVAL.",
+ "source": "assets/campus-map/lhs-sdrrmc-evacuation-map.jpg",
+ "viewBox": [
+  -80,
+  170,
+  1440,
+  620
+ ],
+ "campusOutline": [
+  [
+   73,
+   210
+  ],
+  [
+   498,
+   210
+  ],
+  [
+   705,
+   263
+  ],
+  [
+   1265,
+   263
+  ],
+  [
+   1265,
+   660
+  ],
+  [
+   73,
+   660
+  ]
+ ],
+ "streets": [
+  {
+   "id": "flores",
+   "name": "Flores de Mayo St",
+   "rect": [
+    0,
+    172,
+    1280,
+    36
+   ],
+   "label": {
+    "x": 640,
+    "y": 192,
+    "rotate": 0,
+    "size": 17
+   }
+  },
+  {
+   "id": "misa",
+   "name": "Misa de Gallo St",
+   "rect": [
+    20,
+    208,
+    52,
+    452
+   ],
+   "label": {
+    "x": 40,
+    "y": 430,
+    "rotate": 90,
+    "size": 15
+   }
+  }
+ ],
+ "ascensionRoad": {
+  "width": 36,
+  "points": [[-58, 630], [46, 668], [100, 687], [1240, 687], [1265, 700], [1335, 772]],
+  "source": "OpenStreetMap contributors, ways 1512013940 and 151838677, aligned to the schematic campus plan",
+  "license": "ODbL-1.0"
+ },
+ "evacuationArea": {
+  "id": "evacuation",
+  "name": "Ascension Road (Evacuation Area)",
+  "points": [
+   [
+    60,
+    664
+   ],
+   [
+    1265,
+    664
+   ],
+   [
+    1265,
+    710
+   ],
+   [
+    60,
+    710
+   ]
+  ],
+  "label": {
+   "x": 640,
+   "y": 687,
+   "size": 22
+  }
+ },
+ "gates": [
+  {
+   "id": "gate-west",
+   "name": "West Gate",
+   "detail": "by the Guard House and Property Room",
+   "exitVia": "Misa de Gallo St",
+   "x": 100,
+   "y": 281,
+   "facing": "west"
+  },
+  {
+   "id": "gate-east",
+   "name": "East Gate",
+   "detail": "by the SPED Building and Guard House",
+   "x": 1050,
+   "y": 628,
+   "facing": "south"
+  }
+ ],
+ "buildings": [
+  {
+   "id": "property-room",
+   "name": "Property Room",
+   "type": "building",
+   "color": "#d9d9d9",
+   "textColor": "#111111",
+   "points": [
+    [
+     83,
+     225
+    ],
+    [
+     175,
+     225
+    ],
+    [
+     175,
+     259
+    ],
+    [
+     83,
+     259
+    ]
+   ],
+   "label": {
+    "x": 129,
+    "y": 242,
+    "lines": [
+     "PROPERTY",
+     "ROOM"
+    ],
+    "size": 12,
+    "rotate": 0
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "castello-1",
+   "name": "Castello Building I",
+   "type": "building",
+   "color": "#7030a0",
+   "textColor": "#ffffff",
+   "points": [
+    [
+     179,
+     225
+    ],
+    [
+     485,
+     225
+    ],
+    [
+     485,
+     279
+    ],
+    [
+     179,
+     279
+    ]
+   ],
+   "label": {
+    "x": 332,
+    "y": 252,
+    "lines": [
+     "CASTELLO BUILDING I"
+    ],
+    "size": 19,
+    "rotate": 0
+   },
+   "floors": 4,
+   "approximateFloors": false
+  },
+  {
+   "id": "vargas",
+   "name": "Vargas Building",
+   "type": "building",
+   "color": "#00b0f0",
+   "textColor": "#ffffff",
+   "points": [
+    [
+     312,
+     302
+    ],
+    [
+     604,
+     285
+    ],
+    [
+     607,
+     340
+    ],
+    [
+     315,
+     357
+    ]
+   ],
+   "label": {
+    "x": 460,
+    "y": 321,
+    "lines": [
+     "VARGAS BUILDING"
+    ],
+    "size": 21,
+    "rotate": -3
+   },
+   "floors": 4,
+   "approximateFloors": false
+  },
+  {
+   "id": "canteen",
+   "name": "Canteen",
+   "type": "building",
+   "color": "#ffe699",
+   "textColor": "#111111",
+   "points": [
+    [
+     607,
+     283
+    ],
+    [
+     667,
+     283
+    ],
+    [
+     667,
+     339
+    ],
+    [
+     607,
+     339
+    ]
+   ],
+   "label": {
+    "x": 637,
+    "y": 311,
+    "lines": [
+     "CANTEEN"
+    ],
+    "size": 12,
+    "rotate": 90
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "mathay",
+   "name": "Mathay Building",
+   "type": "building",
+   "color": "#d5aebd",
+   "textColor": "#111111",
+   "points": [
+    [
+     669,
+     281
+    ],
+    [
+     964,
+     281
+    ],
+    [
+     964,
+     336
+    ],
+    [
+     669,
+     336
+    ]
+   ],
+   "label": {
+    "x": 817,
+    "y": 309,
+    "lines": [
+     "MATHAY BUILDING"
+    ],
+    "size": 19,
+    "rotate": 0
+   },
+   "floors": 3,
+   "approximateFloors": false
+  },
+  {
+   "id": "green-house",
+   "name": "Green House",
+   "type": "building",
+   "color": "#ffffff",
+   "textColor": "#111111",
+   "points": [
+    [
+     967,
+     279
+    ],
+    [
+     1015,
+     279
+    ],
+    [
+     1015,
+     435
+    ],
+    [
+     967,
+     435
+    ]
+   ],
+   "label": {
+    "x": 991,
+    "y": 357,
+    "lines": [
+     "Green House"
+    ],
+    "size": 14,
+    "rotate": 90
+   },
+   "floors": 1,
+   "approximateFloors": false
+  },
+  {
+   "id": "blue",
+   "name": "Blue Building",
+   "type": "building",
+   "color": "#bf9000",
+   "textColor": "#ffffff",
+   "points": [
+    [
+     1021,
+     279
+    ],
+    [
+     1081,
+     279
+    ],
+    [
+     1081,
+     551
+    ],
+    [
+     1021,
+     551
+    ]
+   ],
+   "label": {
+    "x": 1051,
+    "y": 415,
+    "lines": [
+     "BLUE BUILDING"
+    ],
+    "size": 20,
+    "rotate": 90
+   },
+   "floors": 5,
+   "approximateFloors": false
+  },
+  {
+   "id": "dpwh",
+   "name": "DPWH Building",
+   "type": "building",
+   "color": "#70ad47",
+   "textColor": "#ffffff",
+   "points": [
+    [
+     1094,
+     279
+    ],
+    [
+     1153,
+     279
+    ],
+    [
+     1153,
+     571
+    ],
+    [
+     1094,
+     571
+    ]
+   ],
+   "label": {
+    "x": 1124,
+    "y": 425,
+    "lines": [
+     "DPWH BUILDING"
+    ],
+    "size": 20,
+    "rotate": 90
+   },
+   "floors": 3,
+   "approximateFloors": false
+  },
+  {
+   "id": "storage-ne",
+   "name": "Storage Room (northeast)",
+   "type": "building",
+   "color": "#ffe699",
+   "textColor": "#111111",
+   "points": [
+    [
+     1164,
+     279
+    ],
+    [
+     1225,
+     279
+    ],
+    [
+     1225,
+     334
+    ],
+    [
+     1164,
+     334
+    ]
+   ],
+   "label": {
+    "x": 1195,
+    "y": 307,
+    "lines": [
+     "STORAGE",
+     "ROOM"
+    ],
+    "size": 11,
+    "rotate": 0
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "guard-west",
+   "name": "Guard House (west gate)",
+   "type": "building",
+   "color": "#d9d9d9",
+   "textColor": "#111111",
+   "points": [
+    [
+     83,
+     296
+    ],
+    [
+     135,
+     296
+    ],
+    [
+     135,
+     330
+    ],
+    [
+     83,
+     330
+    ]
+   ],
+   "label": {
+    "x": 109,
+    "y": 313,
+    "lines": [
+     "GUARD",
+     "HOUSE"
+    ],
+    "size": 11,
+    "rotate": 0
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "clinic",
+   "name": "Clinic",
+   "type": "building",
+   "color": "#ffff00",
+   "textColor": "#111111",
+   "points": [
+    [
+     83,
+     332
+    ],
+    [
+     135,
+     332
+    ],
+    [
+     135,
+     368
+    ],
+    [
+     83,
+     368
+    ]
+   ],
+   "label": {
+    "x": 109,
+    "y": 350,
+    "lines": [
+     "CLINIC"
+    ],
+    "size": 13,
+    "rotate": 0
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "simon",
+   "name": "Simon Building",
+   "type": "building",
+   "color": "#bfbfbf",
+   "textColor": "#111111",
+   "points": [
+    [
+     83,
+     370
+    ],
+    [
+     135,
+     370
+    ],
+    [
+     135,
+     590
+    ],
+    [
+     83,
+     590
+    ]
+   ],
+   "label": {
+    "x": 109,
+    "y": 480,
+    "lines": [
+     "SIMON BUILDING"
+    ],
+    "size": 22,
+    "rotate": 90
+   },
+   "floors": 3,
+   "approximateFloors": false
+  },
+  {
+   "id": "waste",
+   "name": "Waste Area",
+   "type": "landmark",
+   "color": "#ff0000",
+   "textColor": "#ffffff",
+   "points": [
+    [
+     82,
+     597
+    ],
+    [
+     116,
+     597
+    ],
+    [
+     116,
+     640
+    ],
+    [
+     82,
+     640
+    ]
+   ],
+   "label": {
+    "x": 99,
+    "y": 619,
+    "lines": [
+     "WASTE"
+    ],
+    "size": 9,
+    "rotate": 0
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "boys-cr",
+   "name": "Boys' CR",
+   "type": "building",
+   "color": "#ffffff",
+   "textColor": "#111111",
+   "points": [
+    [
+     123,
+     610
+    ],
+    [
+     176,
+     610
+    ],
+    [
+     176,
+     646
+    ],
+    [
+     123,
+     646
+    ]
+   ],
+   "label": {
+    "x": 150,
+    "y": 628,
+    "lines": [
+     "BOY'S",
+     "CR"
+    ],
+    "size": 12,
+    "rotate": 0
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "bautista-west",
+   "name": "Bautista Building I",
+   "type": "building",
+   "color": "#ffc000",
+   "textColor": "#111111",
+   "points": [
+    [
+     188,
+     593
+    ],
+    [
+     255,
+     593
+    ],
+    [
+     255,
+     649
+    ],
+    [
+     188,
+     649
+    ]
+   ],
+   "label": {
+    "x": 222,
+    "y": 621,
+    "lines": [
+     "BAUTISTA",
+     "BUILDING",
+     "II"
+    ],
+    "size": 11,
+    "rotate": 0
+   },
+   "floors": 4,
+   "approximateFloors": false
+  },
+  {
+   "id": "tvl",
+   "name": "TVL Building",
+   "type": "building",
+   "color": "#ffd966",
+   "textColor": "#111111",
+   "points": [
+    [
+     256,
+     593
+    ],
+    [
+     455,
+     593
+    ],
+    [
+     455,
+     649
+    ],
+    [
+     256,
+     649
+    ]
+   ],
+   "label": {
+    "x": 356,
+    "y": 621,
+    "lines": [
+     "TVL BUILDING"
+    ],
+    "size": 23,
+    "rotate": 0
+   },
+   "floors": 4,
+   "approximateFloors": false
+  },
+  {
+   "id": "storage-s",
+   "name": "Storage (south)",
+   "type": "landmark",
+   "color": "#bfbfbf",
+   "textColor": "#111111",
+   "points": [
+    [
+     458,
+     593
+    ],
+    [
+     483,
+     593
+    ],
+    [
+     483,
+     652
+    ],
+    [
+     458,
+     652
+    ]
+   ],
+   "label": {
+    "x": 471,
+    "y": 623,
+    "lines": [
+     "STORAGE"
+    ],
+    "size": 9,
+    "rotate": 90
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "castello-2",
+   "name": "Castello Building II",
+   "type": "building",
+   "color": "#7030a0",
+   "textColor": "#ffffff",
+   "points": [
+    [
+     485,
+     596
+    ],
+    [
+     628,
+     596
+    ],
+    [
+     628,
+     652
+    ],
+    [
+     485,
+     652
+    ]
+   ],
+   "label": {
+    "x": 557,
+    "y": 624,
+    "lines": [
+     "CASTELLO",
+     "BUILDING II"
+    ],
+    "size": 17,
+    "rotate": 0
+   },
+   "floors": 4,
+   "approximateFloors": false
+  },
+  {
+   "id": "bautista-east",
+   "name": "Bautista Building II",
+   "type": "building",
+   "color": "#ffc000",
+   "textColor": "#111111",
+   "points": [
+    [
+     631,
+     596
+    ],
+    [
+     714,
+     596
+    ],
+    [
+     714,
+     652
+    ],
+    [
+     631,
+     652
+    ]
+   ],
+   "label": {
+    "x": 673,
+    "y": 624,
+    "lines": [
+     "BAUTISTA",
+     "BUILDING",
+     "II"
+    ],
+    "size": 11,
+    "rotate": 0
+   },
+   "floors": 4,
+   "approximateFloors": false
+  },
+  {
+   "id": "sonny",
+   "name": "Sonny Belmonte Building",
+   "type": "building",
+   "color": "#b45f06",
+   "textColor": "#ffe699",
+   "points": [
+    [
+     717,
+     596
+    ],
+    [
+     1033,
+     596
+    ],
+    [
+     1033,
+     652
+    ],
+    [
+     717,
+     652
+    ]
+   ],
+   "label": {
+    "x": 875,
+    "y": 624,
+    "lines": [
+     "SONNY BELMONTE BUILDING"
+    ],
+    "size": 19,
+    "rotate": 0
+   },
+   "floors": 4,
+   "approximateFloors": false
+  },
+  {
+   "id": "guard-east",
+   "name": "Guard House (east gate)",
+   "type": "building",
+   "color": "#d9d9d9",
+   "textColor": "#111111",
+   "points": [
+    [
+     1065,
+     613
+    ],
+    [
+     1097,
+     613
+    ],
+    [
+     1097,
+     648
+    ],
+    [
+     1065,
+     648
+    ]
+   ],
+   "label": {
+    "x": 1081,
+    "y": 631,
+    "lines": [
+     "GUARD",
+     "HOUSE"
+    ],
+    "size": 7,
+    "rotate": 0
+   },
+   "floors": 1,
+   "approximateFloors": true
+  },
+  {
+   "id": "sped",
+   "name": "SPED Building",
+   "type": "building",
+   "color": "#a9d18e",
+   "textColor": "#111111",
+   "points": [
+    [
+     1100,
+     603
+    ],
+    [
+     1256,
+     603
+    ],
+    [
+     1256,
+     647
+    ],
+    [
+     1100,
+     647
+    ]
+   ],
+   "label": {
+    "x": 1178,
+    "y": 625,
+    "lines": [
+     "SPED BUILDING"
+    ],
+    "size": 19,
+    "rotate": 0
+   },
+   "floors": 2,
+   "approximateFloors": false
+  },
+  {
+   "id": "covered-court",
+   "name": "Covered Court",
+   "type": "landmark",
+   "color": "#5b9bd5",
+   "textColor": "#ffffff",
+   "points": [
+    [
+     394,
+     388
+    ],
+    [
+     681,
+     388
+    ],
+    [
+     681,
+     545
+    ],
+    [
+     394,
+     545
+    ]
+   ],
+   "label": {
+    "x": 538,
+    "y": 467,
+    "lines": [
+     "COVERED COURT"
+    ],
+    "size": 22,
+    "rotate": 0
+   },
+   "floors": null,
+   "approximateFloors": false
+  }
+ ],
+ "routes": [
+  {
+   "buildingId": "property-room",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     128,
+     259
+    ],
+    [
+     128,
+     278
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "castello-1",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     330,
+     280
+    ],
+    [
+     210,
+     293
+    ],
+    [
+     140,
+     290
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "vargas",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     312,
+     328
+    ],
+    [
+     185,
+     300
+    ],
+    [
+     140,
+     290
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "tvl",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     355,
+     593
+    ],
+    [
+     165,
+     330
+    ],
+    [
+     150,
+     298
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "bautista-west",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     218,
+     593
+    ],
+    [
+     160,
+     335
+    ],
+    [
+     150,
+     298
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "castello-2",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     487,
+     625
+    ],
+    [
+     392,
+     465
+    ],
+    [
+     190,
+     310
+    ],
+    [
+     140,
+     290
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "simon",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     135,
+     480
+    ],
+    [
+     145,
+     340
+    ],
+    [
+     140,
+     300
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "boys-cr",
+   "gateId": "gate-west",
+   "approximate": false,
+   "points": [
+    [
+     150,
+     610
+    ],
+    [
+     150,
+     360
+    ],
+    [
+     140,
+     300
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "clinic",
+   "gateId": "gate-west",
+   "approximate": true,
+   "points": [
+    [
+     135,
+     350
+    ],
+    [
+     145,
+     320
+    ],
+    [
+     140,
+     295
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "guard-west",
+   "gateId": "gate-west",
+   "approximate": true,
+   "points": [
+    [
+     135,
+     313
+    ],
+    [
+     140,
+     295
+    ],
+    [
+     100,
+     281
+    ],
+    [
+     58,
+     285
+    ],
+    [
+     58,
+     687
+    ],
+    [
+     220,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "canteen",
+   "gateId": "gate-east",
+   "approximate": false,
+   "points": [
+    [
+     638,
+     340
+    ],
+    [
+     958,
+     528
+    ],
+    [
+     975,
+     565
+    ],
+    [
+     1025,
+     585
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "mathay",
+   "gateId": "gate-east",
+   "approximate": false,
+   "points": [
+    [
+     817,
+     338
+    ],
+    [
+     958,
+     528
+    ],
+    [
+     975,
+     565
+    ],
+    [
+     1025,
+     585
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "bautista-east",
+   "gateId": "gate-east",
+   "approximate": false,
+   "points": [
+    [
+     672,
+     596
+    ],
+    [
+     945,
+     580
+    ],
+    [
+     1025,
+     588
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "blue",
+   "gateId": "gate-east",
+   "approximate": false,
+   "points": [
+    [
+     1051,
+     551
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "dpwh",
+   "gateId": "gate-east",
+   "approximate": false,
+   "points": [
+    [
+     1153,
+     447
+    ],
+    [
+     1178,
+     583
+    ],
+    [
+     1100,
+     583
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "sped",
+   "gateId": "gate-east",
+   "approximate": true,
+   "points": [
+    [
+     1130,
+     603
+    ],
+    [
+     1100,
+     583
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "green-house",
+   "gateId": "gate-east",
+   "approximate": true,
+   "points": [
+    [
+     991,
+     435
+    ],
+    [
+     975,
+     520
+    ],
+    [
+     975,
+     565
+    ],
+    [
+     1025,
+     585
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "storage-ne",
+   "gateId": "gate-east",
+   "approximate": true,
+   "points": [
+    [
+     1194,
+     334
+    ],
+    [
+     1190,
+     583
+    ],
+    [
+     1100,
+     583
+    ],
+    [
+     1050,
+     600
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "sonny",
+   "gateId": "gate-east",
+   "approximate": true,
+   "points": [
+    [
+     1033,
+     625
+    ],
+    [
+     1050,
+     628
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  },
+  {
+   "buildingId": "guard-east",
+   "gateId": "gate-east",
+   "approximate": true,
+   "points": [
+    [
+     1065,
+     630
+    ],
+    [
+     1050,
+     630
+    ],
+    [
+     1050,
+     660
+    ],
+    [
+     1050,
+     687
+    ],
+    [
+     930,
+     687
+    ]
+   ]
+  }
+ ],
+ "avoidAreas": [],
+ "floorsNote": "Reported floor counts are from the project team. Other floor counts are estimates."
+}
