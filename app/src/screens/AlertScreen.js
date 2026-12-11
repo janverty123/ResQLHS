@@ -7,7 +7,7 @@ import { getOrSetDisplayedAt } from '../storage';
 import { queueCheckin, getCheckin, flushQueue, onQueueChange } from '../checkin';
 import { dayTime, hhmm } from '../time';
 import { colors, spacing, radius, type, tabular } from '../theme';
-import { AppButton, Banner, PendingTag } from '../ui';
+import { AppButton, Banner } from '../ui';
 
 export default function AlertScreen({ alert, uid, studentId, offline, onMap, myBuildingId }) {
   const insets = useSafeAreaInsets();
@@ -65,10 +65,9 @@ export default function AlertScreen({ alert, uid, studentId, offline, onMap, myB
       {offline ? <Banner tone="warning" text="Showing a saved alert. Its status may have changed while offline." style={styles.notice} /> : null}
 
       <View style={styles.intro}>
-        <View style={styles.symbol}><Icon name={action.approved ? action.glyph : 'account-check-outline'} size={62} color={colors.ink} /></View>
-        <Text style={styles.title} accessibilityRole="header">{action.approved ? action.label : 'School check-in'}</Text>
-        {action.approved && action.detail ? <Text style={styles.description}>{action.detail}</Text> : null}
-        {!action.approved ? <PendingTag style={{ marginTop: spacing.md }} /> : null}
+        <View style={styles.symbol}><Icon name={action.glyph} size={62} color={colors.ink} /></View>
+        <Text style={styles.title} accessibilityRole="header">{action.label}</Text>
+        {action.detail ? <Text style={styles.description}>{action.detail}</Text> : null}
       </View>
 
       <View style={styles.checkin} accessibilityLiveRegion="polite">

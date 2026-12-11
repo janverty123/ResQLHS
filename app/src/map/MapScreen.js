@@ -21,7 +21,7 @@ const MAP_VIEWS = [
 
 export default function MapScreen({ initialBuildingId, initialFloor, preferEvacuation = false, enableLocation = false, onSetMyBuilding, onClose, hideHeader = false }) {
   const navigation = useContext(NavigationContext);
-  const [mode, setMode] = useState(onClose ? '2d' : '3d');
+  const [mode, setMode] = useState('2d');
   const [chosenId, setChosenId] = useState(initialBuildingId || null);
   const [chosenFloor, setChosenFloor] = useState(initialFloor || null);
   const [chosenModel, setChosenModel] = useState(null);

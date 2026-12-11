@@ -3,7 +3,7 @@ import { View, Text, StyleSheet } from 'react-native';
 import { MaterialCommunityIcons as Icon } from '@expo/vector-icons';
 import { listActions, HAZARDS, HAZARD_LABEL, EVAC } from '../hazards';
 import { colors, spacing, radius, type } from '../theme';
-import { Screen, Card, PendingTag, SectionTitle, Reveal, IconTile, Chip } from '../ui';
+import { Screen, Card, SectionTitle, Reveal, IconTile, Chip } from '../ui';
 
 const cards = listActions(); // read once; the file does not change while the app runs
 
@@ -29,7 +29,6 @@ export default function GuideTab() {
                   <Text style={styles.afterText}>{c.afterShaking}</Text>
                 </View>
               ) : null}
-              {!c.approved ? <PendingTag style={{ marginTop: spacing.md }} /> : null}
             </Card>
           </Reveal>
         );
@@ -40,7 +39,6 @@ export default function GuideTab() {
           <SectionTitle icon="map-marker-check">Evacuation area</SectionTitle>
           <Text style={styles.detail}>{EVAC.text}</Text>
           <Text style={styles.src}>Source: {EVAC.source}</Text>
-          {!EVAC.approved ? <PendingTag style={{ marginTop: spacing.md }} /> : null}
         </Card>
       </Reveal>
     </Screen>

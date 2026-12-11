@@ -5,13 +5,13 @@
     "earthquake": {
       "icon": "drop-cover-hold",
       "label": { "text": "Drop, Cover, Hold", "approved": false },
-      "detail": { "text": "PLACEHOLDER: get under a sturdy desk and hold on.", "approved": false },
-      "afterShaking": { "text": "PLACEHOLDER: when shaking stops, follow staff to the evacuation area.", "approved": false }
+      "detail": { "text": "Get under a sturdy desk and hold on.", "approved": false },
+      "afterShaking": { "text": "When shaking stops, follow staff to the evacuation area.", "approved": false }
     },
     "typhoon": {
       "icon": "stay-indoors",
-      "label": { "text": "PLACEHOLDER: Stay indoors", "approved": false },
-      "detail": { "text": "PLACEHOLDER: wait for staff instructions.", "approved": false }
+      "label": { "text": "Stay indoors", "approved": false },
+      "detail": { "text": "Wait for staff instructions.", "approved": false }
     }
   }
 }
