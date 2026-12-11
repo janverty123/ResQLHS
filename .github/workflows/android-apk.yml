@@ -1,0 +1,38 @@
+name: Android demo APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: Install JavaScript packages
+        working-directory: app
+        run: npm ci
+      - name: Generate Android project
+        working-directory: app
+        run: npx expo prebuild --platform android --no-install
+      - name: Build standalone APK
+        working-directory: app/android
+        run: ./gradlew --no-daemon assembleRelease -PreactNativeArchitectures=arm64-v8a
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: ResQLHS-Android-Demo
+          path: app/android/app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
