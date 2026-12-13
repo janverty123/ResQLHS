@@ -29,6 +29,12 @@ jobs:
       - name: Generate Android project
         working-directory: app
         run: npx expo prebuild --platform android --no-install
+      - name: Keep Expo GL members used by Android release builds
+        working-directory: app
+        run: |
+          test -f android/app/proguard-rules.pro
+          printf '\n' >> android/app/proguard-rules.pro
+          cat expo-gl-release.pro >> android/app/proguard-rules.pro
       - name: Build standalone APK
         working-directory: app/android
         run: ./gradlew --no-daemon assembleRelease -PreactNativeArchitectures=arm64-v8a
